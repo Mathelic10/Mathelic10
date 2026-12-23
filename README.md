@@ -6,7 +6,7 @@ I am completing an MSc in Computational and Applied Mathematics at FAU Erlangen-
 
 ## Now
 
-- **Master's thesis, Bosch Research:** modelling the vibration of a wafer-grinding spindle with geometric (Clifford) algebra, and testing the model on measured data.
+- **Master's thesis, Bosch Research:** modelling the vibration of a wafer-grinding spindle with geometric (Clifford) algebra and testing the model on measured data.
 - **Data Scientist (part-time), Alfred-Wegener-Institut:** stereo camera calibration and scientific data pipelines for marine and climate research.
 
 ## Before
